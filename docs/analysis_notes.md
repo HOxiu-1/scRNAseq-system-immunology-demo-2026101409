@@ -24,28 +24,36 @@ Single-cell RNA-seq
 
 The input data should be stored locally in:
 
+```text
 data/raw/filtered_feature_bc_matrix/
+```
 
 ## QC parameters
 
+```text
 min.cells = 3
 min.features = 200
 nFeature_RNA > 200
 nFeature_RNA < 6000
 percent.mt < 15
+```
 
 ## Dimensional reduction and clustering parameters
 
+```text
 Variable genes = 3000
 PCA dimensions = 1:30
 Resolution = 0.5
 UMAP dimensions = 1:30
+```
 
 ## Marker gene analysis
 
+```text
 only.pos = TRUE
 min.pct = 0.25
 logfc.threshold = 0.25
+```
 
 ## Notes
 
